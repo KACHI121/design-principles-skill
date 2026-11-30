@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Example checkout — before</title>
+    <style>
+      body {
+        background: #fff;
+        color: #aaa;
+        font: 16px/1.35 Arial, sans-serif;
+        margin: 0;
+        padding: 24px;
+      }
+
+      .checkout {
+        margin: 0 auto;
+        max-width: 420px;
+      }
+
+      .field {
+        border: 1px solid #aaa;
+        display: block;
+        margin: 8px 0 16px;
+        padding: 10px;
+        width: 100%;
+      }
+
+      .field.invalid {
+        border-color: #d33;
+      }
+
+      .icon-submit {
+        background: #222;
+        border: 0;
+        color: #fff;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="checkout">
+      <h1>Checkout</h1>
+      <form>
+        <label for="email">Email</label>
+        <input class="field invalid" id="email" name="email" type="email" value="not-an-email">
+        <button class="icon-submit" type="submit">
+          <span aria-hidden="true">→</span>
+        </button>
+      </form>
+    </main>
+  </body>
+</html>
