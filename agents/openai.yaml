@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Principles"
+  short_description: "Apply practical UI and UX design principles"
+  default_prompt: "Use $design-principles to review this interface and suggest focused improvements."
