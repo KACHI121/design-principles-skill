@@ -8,6 +8,8 @@ description: Review, design, or improve frontend interfaces using practical prin
 
 Use this skill to make interfaces clearer, more usable, more accessible, and more coherent. Treat the principles as decision aids, not rigid laws. Preserve the user’s goals, existing brand direction, and technical constraints.
 
+This workflow is portable across Codex, Claude Code, OpenCode, and other AI agents. Use the host’s available file, editing, and browser tools; read references relative to this skill directory. If a required tool is unavailable, provide the supported analysis and state which verification remains unperformed.
+
 ## Workflow
 
 Choose the mode from the request. A review produces findings without editing the product. An implementation request authorizes scoped changes; follow the existing stack and components. If only a screenshot is supplied, separate visible findings from behavior that requires runtime inspection. State material assumptions and never claim checks that were not performed.

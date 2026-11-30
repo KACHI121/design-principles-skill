@@ -2,6 +2,8 @@
 
 An Agent Skills workflow by Wallace Kachingwe for reviewing and improving UI/UX, typography, layout, accessibility, responsive behavior, and motion.
 
+Designed for use with Codex, Claude Code, OpenCode, and any other AI agent that supports the Agent Skills format. Agents without native skills support can use the Markdown instructions as task context and read the linked references as needed.
+
 ## Use it
 
 - Review an interface with prioritized, evidence-based findings.
@@ -29,6 +31,12 @@ git clone https://github.com/KACHI121/design-principles-skill.git .agents/skills
 In Codex, explicitly request $design-principles. Hosts supporting automatic discovery can select it from its name and description. The portable core is SKILL.md and references/. The agents/openai.yaml file supplies optional Codex UI metadata. Compatibility with every host has not been tested.
 
 No runtime dependencies or credentials are required to read the skill. Actual browser checks and code changes use the tools available in your agent environment.
+
+### Other agents
+
+Claude Code users can install this repository into .claude/skills/design-principles. OpenCode users can install into .opencode/skills/design-principles. Keep SKILL.md and references/ together; no conversion of the core instructions is required for these skill directories. See the current [Claude Code skills documentation](https://code.claude.com/docs/en/skills) and [OpenCode skills documentation](https://opencode.ai/docs/skills).
+
+For an agent without skill discovery, ask: “Read SKILL.md in this repository, follow its design workflow for this task, and read the relevant linked references.” It needs access to the files or their contents. Available tools and model capabilities determine which verification steps it can perform.
 
 ## Repository contents
 
