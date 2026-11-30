@@ -30,6 +30,12 @@ git clone https://github.com/KACHI121/design-principles-skill.git .agents/skills
 
 In Codex, explicitly request $design-principles. Hosts supporting automatic discovery can select it from its name and description. The portable core is SKILL.md and references/. The agents/openai.yaml file supplies optional Codex UI metadata. See the compatibility matrix below for tested hosts and known limits.
 
+#### Codex activation
+
+After installing, start a new Codex session in the target project. Type `/skills` and select **Design Principles** from the skill picker. On Codex surfaces where the slash menu exposes skills directly, type `/` and search for **Design Principles**.
+
+You can also activate it explicitly with `$design-principles`. A public `SKILL.md` cannot define an arbitrary `/design-principles` command; the slash menu and its available commands are controlled by Codex. The `agents/openai.yaml` file supplies the display name and default prompt used by supported Codex surfaces.
+
 No runtime dependencies or credentials are required to read the skill. Actual browser checks and code changes use the tools available in your agent environment.
 
 ### Other agents
