@@ -57,6 +57,7 @@ See [the recorded evaluation](evals/results/2026-11-30.md) for the prompts, chec
 | --- | --- |
 | SKILL.md | Activation, workflow, output expectations |
 | references/ | Design heuristics, accessibility checks, sources |
+| examples/ | Original before-and-after source fixture |
 | agents/openai.yaml | Codex UI metadata |
 | evals/ | Behavioral test prompts, expectations, and evaluation procedure |
 | evals/results/ | Dated records of evaluations actually run |

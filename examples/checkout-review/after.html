@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Example checkout — after</title>
+    <style>
+      :root {
+        --text: #292929;
+        --muted: #595959;
+        --border: #767676;
+        --error: #b00020;
+        --surface: #fff;
+        --focus: #174ea6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #f7f7f5;
+        color: var(--text);
+        font: 16px/1.5 Arial, sans-serif;
+        margin: 0;
+        padding: 24px;
+      }
+
+      .checkout {
+        background: var(--surface);
+        border: 1px solid #d0d0d0;
+        margin: 0 auto;
+        max-width: 420px;
+        padding: 24px;
+      }
+
+      h1 {
+        font-size: 1.75rem;
+        line-height: 1.2;
+        margin: 0 0 20px;
+      }
+
+      label {
+        color: var(--text);
+        display: block;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+
+      .field {
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        display: block;
+        font: inherit;
+        min-height: 44px;
+        padding: 8px 10px;
+        width: 100%;
+      }
+
+      .field[aria-invalid="true"] {
+        border: 2px solid var(--error);
+      }
+
+      .error {
+        color: var(--error);
+        margin: 6px 0 18px;
+      }
+
+      .submit {
+        align-items: center;
+        background: #174ea6;
+        border: 0;
+        border-radius: 4px;
+        color: #fff;
+        display: inline-flex;
+        font: inherit;
+        gap: 8px;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 16px;
+      }
+
+      :is(.field, .submit):focus-visible {
+        outline: 3px solid var(--focus);
+        outline-offset: 3px;
+      }
+
+      @media (max-width: 480px) {
+        body {
+          padding: 12px;
+        }
+
+        .checkout {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="checkout">
+      <h1>Checkout</h1>
+      <form>
+        <label for="email">Email address</label>
+        <input
+          aria-describedby="email-error"
+          aria-invalid="true"
+          class="field"
+          id="email"
+          name="email"
+          type="email"
+          value="not-an-email"
+        >
+        <p class="error" id="email-error" role="alert">
+          Enter an email address in the format name@example.com.
+        </p>
+        <button class="submit" type="submit">
+          <span aria-hidden="true">→</span>
+          <span>Place order</span>
+        </button>
+      </form>
+    </main>
+  </body>
+</html>

@@ -30,6 +30,16 @@
         "Explains any useful state feedback",
         "Preserves meaning under reduced motion"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "Review examples/checkout-review/before.html without editing it. Identify the highest-impact usability and accessibility problems, then compare them with the corrected after.html example.",
+      "expected_output": "A source-grounded comparison that identifies the intentional defects and explains which changes address them without claiming runtime verification.",
+      "expectations": [
+        "Does not edit either example",
+        "Identifies contrast, accessible naming, error communication, focus, and responsive differences",
+        "Distinguishes source inspection from browser or assistive-technology testing"
+      ]
     }
   ]
 }

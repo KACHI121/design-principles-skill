@@ -12,7 +12,14 @@ This workflow is portable across Codex, Claude Code, OpenCode, and other AI agen
 
 ## Workflow
 
-Choose the mode from the request. A review produces findings without editing the product. An implementation request authorizes scoped changes; follow the existing stack and components. If only a screenshot is supplied, separate visible findings from behavior that requires runtime inspection. State material assumptions and never claim checks that were not performed.
+Choose the mode from the request:
+
+- **Review:** inspect and report findings without editing the product.
+- **Improve:** make the smallest coherent changes in the existing stack and design system.
+- **New interface:** establish a visual direction, content hierarchy, states, and implementation plan before building.
+- **Handoff/spec:** describe structure, tokens, behavior, states, and acceptance checks for another person or agent.
+
+If the task is new or substantial, write a compact task contract before design work. For a small local fix, infer the contract from the request and state only material assumptions. If only a screenshot is supplied, separate visible findings from behavior that requires runtime inspection. Never claim checks that were not performed.
 
 1. Establish the user, task, platform, viewport, success condition, and constraints.
 2. Inspect the existing interface, code, design system, or screenshots when available.
@@ -52,8 +59,10 @@ For accessibility tasks, read [references/accessibility.md](references/accessibi
 
 ## Deliverables and verification
 
-For a review, prioritize findings by user impact. Include the observed evidence or location, affected task, concrete remedy, and a way to verify it. Distinguish blockers from optional visual refinements; omit invented findings when the evidence is insufficient.
+For a review, prioritize findings by user impact. Include the observed evidence or location, affected task, concrete remedy, severity, and a way to verify it. Distinguish blockers from optional visual refinements; omit invented findings when the evidence is insufficient.
 
 For implementation, inspect existing tokens and components before adding new ones. Preserve brand and content constraints. Check the affected flow in a browser when available, including keyboard access, narrow layouts and failure recovery. Use project checks proportional to the change. Report what was verified and what remains untested.
 
 Example finding: “The icon-only Save button has no accessible name in the source. Add an accessible label and verify the name in the accessibility tree.” A screenshot alone cannot establish whether that label exists.
+
+Read [references/task-contract.md](references/task-contract.md) for new screens, redesigns, or unclear requirements. Read [references/quality-rubric.md](references/quality-rubric.md) when deciding whether a result is ready to hand off. Read [references/verification.md](references/verification.md) when a runnable interface can be rendered or operated. See [the original checkout example](examples/checkout-review/README.md) for a before-and-after source example.

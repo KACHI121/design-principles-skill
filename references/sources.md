@@ -8,3 +8,5 @@ The workflow and explanations in this repository are original summaries of gener
 - [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/): interaction patterns and semantics.
 
 Review sources when changing related guidance. Do not present psychology heuristics, composition formulas, or animation traditions as universal requirements.
+
+The prose and checkout example added in this repository are original material. No third-party code, screenshots, fonts, or other assets are bundled. External standards are linked for reference rather than copied into the repository; check the source terms before adding future examples or assets.

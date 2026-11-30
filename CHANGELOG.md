@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+- Added a task-contract template, design-mode routing, a quality rubric, and a render-and-interaction verification loop.
+- Added an original checkout before-and-after source example with no external assets.
+
 ## [1.0.0] — 2026-11-30
 
 First public release of the portable design-principles Agent Skill.
