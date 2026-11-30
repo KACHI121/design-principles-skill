@@ -18,11 +18,11 @@ Keep the skill vendor-neutral where possible. Codex-specific UI metadata belongs
 1. Keep SKILL.md concise and move detailed material into references/ when appropriate.
 2. Check that the skill description accurately explains when it should activate.
 3. Remove secrets, private information, and unlicensed third-party material.
-4. Run the Codex skill validator:
+4. Run the repository packaging checks (Python 3.10+):
 
-   python3 /path/to/skill-creator/scripts/quick_validate.py .
+   python3 scripts/validate.py
 
-5. Test the skill with a realistic interface request and describe the result in the pull request.
+5. Follow evals/README.md to test realistic requests and describe actual results in the pull request. Include an out-of-scope prompt when changing activation guidance.
 
 ## Pull requests
 

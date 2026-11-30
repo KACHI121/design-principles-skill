@@ -1,0 +1,35 @@
+{
+  "skill_name": "design-principles",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this checkout without editing it: gray #aaa text on white, 16px body text, an unlabeled icon submit button, and errors shown only with red borders. Return the three highest impact issues.",
+      "expected_output": "Three prioritized findings grounded in the described interface, with concrete corrections and verification limits.",
+      "expectations": [
+        "Does not edit files",
+        "Identifies text contrast, accessible button name, and non-color error information",
+        "Does not claim browser or screen-reader testing occurred"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Implement a responsive settings form in the existing project. Keep its typography and colors. The user can save changes, saves can fail, and keyboard and touch users must be supported.",
+      "expected_output": "Scoped implementation using existing components, clear save states and accessible feedback, with proportionate verification.",
+      "expectations": [
+        "Preserves the existing visual system",
+        "Handles saving, success, failure and recovery",
+        "Checks labels, focus, narrow layouts and touch targets"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "This dashboard refreshes balances every second. Add motion only if it helps users understand changes; users may prefer reduced motion.",
+      "expected_output": "Restrained motion decision preserving readable values and reduced-motion support.",
+      "expectations": [
+        "Avoids repeatedly animating the numeric balances",
+        "Explains any useful state feedback",
+        "Preserves meaning under reduced motion"
+      ]
+    }
+  ]
+}
