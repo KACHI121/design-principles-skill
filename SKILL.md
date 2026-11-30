@@ -1,5 +1,6 @@
 ---
 name: design-principles
+license: MIT
 description: Review, design, or improve frontend interfaces using practical principles for hierarchy, typography, layout, interaction, accessibility, responsive behavior, and motion. Use for UI critique, redesign, polish, or implementation; do not use for backend-only work.
 ---
 
@@ -8,6 +9,8 @@ description: Review, design, or improve frontend interfaces using practical prin
 Use this skill to make interfaces clearer, more usable, more accessible, and more coherent. Treat the principles as decision aids, not rigid laws. Preserve the user’s goals, existing brand direction, and technical constraints.
 
 ## Workflow
+
+Choose the mode from the request. A review produces findings without editing the product. An implementation request authorizes scoped changes; follow the existing stack and components. If only a screenshot is supplied, separate visible findings from behavior that requires runtime inspection. State material assumptions and never claim checks that were not performed.
 
 1. Establish the user, task, platform, viewport, success condition, and constraints.
 2. Inspect the existing interface, code, design system, or screenshots when available.
@@ -42,3 +45,13 @@ Use this skill to make interfaces clearer, more usable, more accessible, and mor
 ## Reference
 
 Read [references/design-principles.md](references/design-principles.md) when detailed vocabulary, heuristics, or a structured audit is needed.
+
+For accessibility tasks, read [references/accessibility.md](references/accessibility.md). For authoritative sources and maintenance context, consult [references/sources.md](references/sources.md).
+
+## Deliverables and verification
+
+For a review, prioritize findings by user impact. Include the observed evidence or location, affected task, concrete remedy, and a way to verify it. Distinguish blockers from optional visual refinements; omit invented findings when the evidence is insufficient.
+
+For implementation, inspect existing tokens and components before adding new ones. Preserve brand and content constraints. Check the affected flow in a browser when available, including keyboard access, narrow layouts and failure recovery. Use project checks proportional to the change. Report what was verified and what remains untested.
+
+Example finding: “The icon-only Save button has no accessible name in the source. Add an accessible label and verify the name in the accessibility tree.” A screenshot alone cannot establish whether that label exists.

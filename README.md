@@ -1,77 +1,60 @@
 # Design Principles Skill
 
-A public-ready Codex skill for reviewing, designing, and improving web or app interfaces using practical principles for hierarchy, typography, layout, interaction, accessibility, responsive behavior, and motion.
+An Agent Skills workflow by Wallace Kachingwe for reviewing and improving UI/UX, typography, layout, accessibility, responsive behavior, and motion.
 
-## Contents
+## Use it
 
-~~~
-design-principles/
-├── SKILL.md
-├── agents/
-│   └── openai.yaml
-├── references/
-│   └── design-principles.md
-├── LICENSE
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-└── SECURITY.md
-~~~
+- Review an interface with prioritized, evidence-based findings.
+- Implement scoped improvements while preserving the existing brand and components.
+- Check accessible interactions, responsive layouts, error recovery, and purposeful motion.
 
-## Validate locally
+Example: “Use design-principles to review this checkout. Give me the three highest-impact problems with concrete fixes.”
 
-From this directory, run the skill validator supplied with Codex:
+Example: “Use design-principles to improve this settings form. Preserve its colors and handle loading, success, and failed saves.”
 
-~~~
-python3 /path/to/skill-creator/scripts/quick_validate.py .
+## Install
+
+Clone into a folder named **design-principles** so the installed directory matches the skill manifest:
+
+~~~bash
+git clone https://github.com/KACHI121/design-principles-skill.git design-principles
 ~~~
 
-The validator checks structure, frontmatter, naming, and unfinished placeholders. It does not replace testing the skill against realistic interface requests.
+Place that folder in the skill discovery directory supported by your agent. Follow your host’s current installation documentation; discovery paths and invocation syntax vary. For a host supporting the shared .agents/skills directory:
 
-## Install locally
-
-Copy the design-principles folder into your Codex skills directory, usually:
-
-~~~
-~/.codex/skills/
+~~~bash
+git clone https://github.com/KACHI121/design-principles-skill.git .agents/skills/design-principles
 ~~~
 
-Then invoke it explicitly with:
+In Codex, explicitly request $design-principles. Hosts supporting automatic discovery can select it from its name and description. The portable core is SKILL.md and references/. The agents/openai.yaml file supplies optional Codex UI metadata. Compatibility with every host has not been tested.
 
+No runtime dependencies or credentials are required to read the skill. Actual browser checks and code changes use the tools available in your agent environment.
+
+## Repository contents
+
+| Path | Purpose |
+| --- | --- |
+| SKILL.md | Activation, workflow, output expectations |
+| references/ | Design heuristics, accessibility checks, sources |
+| agents/openai.yaml | Codex UI metadata |
+| evals/ | Behavioral test prompts, expectations, and evaluation procedure |
+| scripts/validate.py | Dependency-free packaging checks |
+| .github/workflows/validate.yml | Packaging checks on pushes and pull requests |
+
+## Validate and evaluate
+
+~~~bash
+python3 scripts/validate.py
 ~~~
-$design-principles
-~~~
 
-It is also configured for implicit discovery when a request clearly involves UI or UX design work.
+Python 3.10 or newer is required for this contributor check. It checks manifest basics, linked references, license attribution, and evaluation inputs. It is not a complete YAML parser or an official conformance certification.
 
-## Compatibility
+Follow [the evaluation procedure](evals/README.md) to compare behavior with and without the skill. Packaging checks do not prove that an agent follows the workflow or that an interface meets WCAG. Report only checks actually performed.
 
-The portable core is SKILL.md plus the references directory. Codex uses agents/openai.yaml for optional UI metadata. Other Agent Skills hosts may use the same SKILL.md while ignoring that file, or may need the instructions copied into their own instruction file.
+## Contribute and maintain
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md). Propose focused improvements with a realistic example and validation evidence. See [sources](references/sources.md) for the standards used to maintain this skill.
 
 ## License
 
-This project is released under the MIT License. See LICENSE for the full text. Contributions are also expected to be compatible with that license.
-
-## Publish on GitHub
-
-1. Check that all source material, images, examples, and assets are yours or properly licensed.
-2. Validate, then commit and push:
-
-~~~
-git init
-git add .
-git commit -m "Create design principles skill"
-git branch -M main
-git remote add origin https://github.com/KACHI121/design-principles-skill.git
-git push -u origin main
-~~~
-
-Keep the repository focused. Add scripts or assets only when they directly support the workflow.
-
-## Test prompts
-
-- “Review this dashboard and identify the three highest-impact UX problems.”
-- “Improve this form for keyboard users, mobile users, and error recovery.”
-- “Redesign this landing page while preserving the existing brand and content.”
-- “Audit this animation and remove motion that does not communicate meaning.”
-
-When the skill produces weak results, add a narrow rule or focused reference section based on the observed failure rather than broad rules for every interface.
+[MIT](LICENSE) · Copyright (c) 2026 Wallace Kachingwe.
